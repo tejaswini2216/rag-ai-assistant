@@ -1,0 +1,3 @@
+Speech emotion recognition is a machine learning task that identifies emotional states from voice signals.
+Common approaches use CNN, LSTM, and transformer-based architectures.
+Speech AI is widely used in call centers, healthcare, and virtual assistants.

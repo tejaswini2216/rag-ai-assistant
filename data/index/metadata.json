@@ -1,0 +1,12 @@
+[
+  {
+    "id": "rag_notes.txt_chunk_0",
+    "source": "rag_notes.txt",
+    "text": "Retrieval Augmented Generation (RAG) combines document retrieval with language model generation. The system converts documents into embeddings and stores them in a vector database such as FAISS. When a user asks a question, the system retrieves relevant document chunks and sends them to a language model. This helps produce accurate answers grounded in real data."
+  },
+  {
+    "id": "speech_ai.txt_chunk_0",
+    "source": "speech_ai.txt",
+    "text": "Speech emotion recognition is a machine learning task that identifies emotional states from voice signals. Common approaches use CNN, LSTM, and transformer-based architectures. Speech AI is widely used in call centers, healthcare, and virtual assistants."
+  }
+]
